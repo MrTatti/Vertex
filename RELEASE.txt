@@ -1,0 +1,191 @@
+================================================================================
+  VERTEX v2.0.5 - RELEASE NOTES & PLAYER QUICK-START GUIDE
+================================================================================
+
+Welcome to Vertex v2.0.5!
+
+What is new in v2.0.5 (full list: CHANGELOG-since-2.0.4.md):
+  - Vertex Online (new mod, included in mods\vertex-online): its own Online
+    world, joined from F8 without restarting. Server account with $1,000,000,
+    the phone's own bank, Real Estate and Vehicle Management apps, the game's
+    garages for sale (walk in with E, keep a car in each), shared parked cars
+    and people, other players' cars, organizations, jobs, text chat (Y) and
+    proximity voice chat (B)
+  - F2 Interactive Mod Menu and mod hub: browse, import and toggle mods;
+    native plugins and ScriptHook VI scripts load in game
+  - Restart-only graphics settings no longer break the picture mid-game, and
+    the green/purple "disco" memory spill is fixed
+  - Full Low to Ultra presets plus a Recommended tier for your hardware
+  - Intel Arc (A and B series) and AMD driver fixes, ray-traced shadow fix
+  - Linux on AMD: black world on vkd3d-proton 3.2 with RADV fixed
+
+Vertex v2.0.5 is a single-binary desktop launcher and runtime featuring:
+  - Unified high-performance D3D12 runtime with 154 compiled DXIL replacement
+    shaders, x86-64-v3 SIMD, and Adaptive CPU Threading (Auto / Single / Multi)
+  - DirectX 12 Agility SDK 1.621.0 bundled directly in D3D12\D3D12Core.dll
+    (eliminates false "graphics card not supported" errors on RTX 5070/40/30/20,
+    AMD RX Vega / 5000 / 6000 / 7000 / 9000, and Intel Arc)
+  - 1-Click "Download All SDKs for My PC" installer (AMD FSR 2.4.0, NVIDIA DLSS
+    Super Resolution, DLSS Ray Reconstruction, NVIDIA Streamline Frame Gen, and
+    DirectX 12 Agility SDK, all SHA-256 verified)
+  - True native Keyboard & Mouse controls (native-keys.txt RAGE action dispatch)
+    with 1:1 mouse aiming, live menu/map cursor, and zero-overlap Xbox /
+    PlayStation controller auto-switching
+  - Live dynamic button prompt glyphs (Keyboard Key Caps, Xbox, PlayStation)
+    with strict 1-to-1 non-overlapping keycaps
+  - Modern F1 In-Game Overlay Hub + full Visuals tab (55+ live graphics settings
+    configurable before launch or live in-game without restarting)
+  - Vertex Lunar-Style Theme-Synced Draggable Telemetry HUD (F2 / F9) and live
+    30-120 FPS cap pacer
+  - Full-screen animated Blue Meshnet shader compiling screen with ETA
+  - Pre-RDNA & RDNA 1 GPU support (Radeon VII, RX Vega 56/64, Vega APUs, RX 5000)
+  - Intel SSE4a runtime instruction patcher (no crashes on Intel CPUs)
+  - Adaptive DXGI VRAM & RT Guard + automatic 8 GB VRAM / 8 GB RAM budgeting
+  - Edge-Aware Anti-Dither pass, live DLSS-RR presets, built-in MVFG 2x,
+    Mods Hub, Saves Library, and plain-English crash repair notices
+
+--------------------------------------------------------------------------------
+  1. QUICK-START GUIDE (WINDOWS)
+--------------------------------------------------------------------------------
+
+Step 1: Extract this archive into a clean folder (for example D:\Vertex\).
+        Keep Vertex.exe, D3D12\D3D12Core.dll, and shader-replace\ together.
+
+Step 2: Launch Vertex.exe.
+        - On the Home screen, pick your game executable when prompted.
+        - If your PC is missing GPU upscaler runtimes (AMD FSR, NVIDIA DLSS,
+          DLSS-RR, or Streamline), click "Download All SDKs for My PC" right on
+          the Home screen (or in Graphics). Vertex downloads only what your GPU
+          needs and verifies every file automatically.
+
+Step 3: NVIDIA Users (Recommended One-Time Step):
+        - Open Graphics -> click "Apply Fix (Admin)" next to "NVIDIA Shader Heap
+          Profile" once so large DirectX 12 shader workloads never crash the
+          NVIDIA driver.
+
+Step 4: Click Play!
+        - On your first run, the animated Blue Meshnet screen compiles shader
+          pipelines automatically and starts the game as soon as it finishes.
+        - Future launches reuse your local shader cache and boot much faster.
+
+--------------------------------------------------------------------------------
+  2. CONTROLS & CONTROLLER GUIDE
+--------------------------------------------------------------------------------
+
+Vertex automatically switches between Keyboard & Mouse and Xbox / PlayStation
+controllers with zero overlap and zero stick-drift interference:
+
+  - Just press any controller button or move a stick -> switches instantly to
+    pure Xbox or PlayStation input and updates on-screen button prompts.
+  - Press any key, click, or move the mouse -> switches instantly back to true
+    native Keyboard & Mouse with 1:1 mouse aiming and Keyboard key-cap prompts.
+
+Key Shortcuts:
+  F1              Open / Close the Modern In-Game Hub (live FPS cap, Visuals,
+                  Upscaler, Ray Tracing, Driving Camera, Exposure, HUD, Controls)
+  F2              Interactive Mod Menu (mods, plugins, ScriptHook VI scripts)
+  F8              Vertex Online (servers, private rooms, Internet, your places)
+  F9              Toggle the Vertex Lunar-Style Telemetry HUD on/off
+  Y / B           Online text chat / push to talk (voice, after turning the
+                  mic on in F8 > Voice Chat)
+  Alt + Enter     Toggle Borderless Fullscreen / Windowed
+  Left Alt / Win  Free mouse cursor
+
+Default Keyboard & Mouse Highlights (fully rebindable in Controls):
+  Movement / Drive        W / A / S / D
+  Jump / Handbrake        Space
+  Sprint (L3)             Left Shift
+  Crouch / Duck (B)       Left Ctrl
+  Interact / Context      E
+  Enter / Exit Vehicle    F
+  Reload / Melee          R
+  Cover                   Q
+  Weapon Wheel            Tab
+  Aim / Shoot             Right Click / Left Click
+  Look Behind (R3)        C
+  Map                     M
+  Phone / HUD / Menu      Arrow Up / Arrow Down / Arrow Left
+  Pause                   Esc (or P)
+  Aircraft Attitude       Numpad 8 (Nose Down), Numpad 5 (Nose Up),
+                          Numpad 4 (Roll Left), Numpad 6 (Roll Right),
+                          W/S (Throttle), A/D (Yaw)
+  Boat / Sub Strafe       Numpad 4 (Left), Numpad 6 (Right)
+  Dual-Stick Minigames    W/A/S/D (Left Stick) + I/J/K/L (Right Stick)
+
+Customizing Controls:
+  Open the Controls tab in the launcher (or via F1 in-game) to rebind any key,
+  adjust mouse sensitivity / Invert Y, or lock Prompt Glyphs to Auto, Keyboard,
+  Xbox, or PlayStation. Changes apply live without restarting.
+
+--------------------------------------------------------------------------------
+  3. GRAPHICS, VISUALS & LOW-VRAM (6-8 GB) GUIDE
+--------------------------------------------------------------------------------
+
+  - Graphics Tab: Pick your display resolution (16:9, 16:10, 21:9, 32:9),
+    upscaler (DLSS, DLSS-RR, or AMD FSR), Frame Generation (DLSS FG, AMD FSR FG,
+    or built-in MVFG 2x), CPU Threading Mode, Anti-Dither, and VRAM Guard.
+  - Visuals Tab (55+ Settings): Fine-tune Shadows, Global Illumination,
+    Reflections, Water, Volumetrics, TAA, Ray Tracing, Gamma, and LOD scales
+    either before launch (applies from frame 1) or live in-game via F1.
+  - HUD Tab: Drag the telemetry HUD anywhere on screen, snap to any corner,
+    pick from 4 synced themes (Vice City, Miami Sunset, Cyber Cyan, Obsidian
+    Stealth), and toggle any of the 10 metrics live.
+  - 6-8 GB VRAM / 8-16 GB RAM PCs:
+    * Keep Adaptive VRAM & RT Guard ON (default).
+    * Use Series S or 1080p with DLSS / FSR Balanced or Performance.
+    * Set Texture Detail to High (-1 Mip) or Medium (-2 Mips) to save 50-75%
+      texture VRAM live.
+
+--------------------------------------------------------------------------------
+  4. VERTEX ONLINE QUICK-START
+--------------------------------------------------------------------------------
+
+  1. Vertex Online is included and switched on (Mods tab: Vertex Online).
+  2. Start your story game, press F8, pick a server or type a private room
+     code, and join. A loading screen covers the switch to the Online world.
+  3. Your Online character is separate from your story: story saving pauses
+     while you are online and your story character waits where you left them.
+  4. F8 Internet has the bank and shops. Buy a garage, walk to its roller door
+     and press E to go in. Drive up to it and press E to park your car inside.
+  5. Every other mod is locked while you are online. The server only accepts
+     the official Vertex 2.0.5 build; when a new release is out, the server
+     tells you to update (use the launcher's update button).
+
+--------------------------------------------------------------------------------
+  5. LINUX / PROTON QUICK-START
+--------------------------------------------------------------------------------
+
+  1. Use GE-Proton (or Proton Experimental) with up-to-date vkd3d-proton and
+     64-bit + 32-bit host Vulkan drivers (vulkan-radeon / nvidia-utils /
+     vulkan-intel).
+  2. Install native Microsoft d3dcompiler_47.dll beside Vertex.exe (or via
+     protontricks <appid> d3dcompiler_47) with WINEDLLOVERRIDES="d3dcompiler_47=n"
+     so 3D world shaders compile properly.
+  3. Do NOT set WINEDLLOVERRIDES="d3d12core=n" under Proton (vkd3d-proton
+     supplies its own DirectX 12 runtime).
+  4. Launch via scripts/linux/launch-proton.sh (full launcher) or
+     scripts/linux/Vertex-Linux.sh (lightweight Python/Tk UI, no WebView2 needed).
+  5. The 1-Click SDK Downloader works inside Proton via WinHTTP. On NVIDIA
+     Linux GPUs, set PROTON_ENABLE_NVAPI=1 for DLSS support.
+
+--------------------------------------------------------------------------------
+  6. TROUBLESHOOTING
+--------------------------------------------------------------------------------
+
+  - "Graphics card not supported":
+    Make sure D3D12\D3D12Core.dll is beside Vertex.exe (click "Download All
+    SDKs for My PC" on Home) and install the latest NVIDIA, AMD, or Intel GPU
+    driver. Supported GPUs include RTX 20/30/40/50, GTX 16, AMD RX 6000/7000/
+    9000, RX 5000 (RDNA 1), Radeon VII / RX Vega 56 & 64 (Pre-RDNA mode),
+    Intel Arc, and modern RDNA 2/3/3.5 APUs (4 GB VRAM / shared memory min).
+  - Pre-RDNA / RDNA 1 GPUs (Vega, Radeon VII, RX 5000):
+    Compatibility mode activates automatically (shown as "VERTEX PRE-RDNA" in
+    the telemetry HUD). Keep Ray Tracing set to Off.
+  - Missing DLL or Startup Crash:
+    Vertex decodes crash codes into plain English with a direct repair button
+    on the alert banner. If you still need help, click "Send Logs" in Advanced
+    or the F1 menu (paths and usernames are automatically scrubbed).
+
+================================================================================
+  Licensed under GPL-3.0-or-later. See LICENSE and THIRD-PARTY-NOTICES.txt.
+================================================================================

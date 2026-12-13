@@ -1,0 +1,24 @@
+{
+  "id": "vertex-online",
+  "name": "Vertex Online",
+  "version": "2.0.5",
+  "author": "Neon and the Vertex Team",
+  "category": "Multiplayer",
+  "license": "Apache-2.0",
+  "hotkey": "F8",
+  "description": "Vertex Online for the 2.0.5 engine: its own Online world, separate from your story. F8 joins servers and private rooms in the game, no restart; every other mod is locked for the session and the server checks that you run the official Vertex build. Your Online character starts at the Y hotel (or in your home), with a server account: $1,000,000 to start, bank and shops in F8 Internet, the phone's own bank, Real Estate and Vehicle Management apps. Buy the game's garages at the Real Estate app's prices, walk in with E at the roller door into the garage's own room, keep a car in each garage, call your cars from F8. Parked cars and people that every player sees, cars that other players drive, ranks, Networks and Motorcycle Clubs, jobs, businesses, office computers, name tags. Y opens text chat; proximity voice chat (mic off until you turn it on in F8 > Voice Chat, push to talk on B). Story saving is paused while you are online.",
+  "thumbnail": "thumbnail.jpg",
+  "credits": "Built by Neon and the Vertex Team (Apache License 2.0). References the public ScriptHook VI NativeDB (CC BY 4.0), ViceHook (MIT) and the Kerosene wardrobe catalog (MIT).",
+  "tags": [
+    "Multiplayer",
+    "Official Servers",
+    "Private Rooms",
+    "Real Estate",
+    "Garages",
+    "Character Creator",
+    "Voice Chat",
+    "Text Chat",
+    "Jobs",
+    "Organizations"
+  ]
+}
